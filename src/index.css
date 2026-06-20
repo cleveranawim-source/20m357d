@@ -1,8 +1,8 @@
 :root {
   font-family:
     Inter, Pretendard, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  color: #21201d;
-  background: #f7f4ef;
+  color: #23242a;
+  background: #f6f7fb;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -20,5 +20,5 @@ body {
 
 ::selection {
   color: #fff;
-  background: #315d55;
+  background: #8b3f5f;
 }

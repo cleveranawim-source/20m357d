@@ -23,10 +23,9 @@ const tabs = [
 ]
 
 const readingSections = [
-  { id: 'openingPsalm', label: '시편 1', placeholder: '예: 시편 1편' },
   { id: 'oldTestament', label: '구약', placeholder: '예: 창세기 1-3장' },
   { id: 'newTestament', label: '신약', placeholder: '예: 마태복음 1장' },
-  { id: 'closingPsalm', label: '시편 2', placeholder: '예: 시편 2편' },
+  { id: 'psalm', label: '시편', placeholder: '예: 시편 1편' },
 ]
 
 const defaultState = {
@@ -370,7 +369,7 @@ function App() {
               <div className="range-panel">
                 <div>
                   <p className="eyebrow">영상 순서에 맞춘 범위</p>
-                  <h3>시편, 구약, 신약, 시편</h3>
+                  <h3>구약, 신약, 시편</h3>
                 </div>
                 <div className="range-grid">
                   {readingSections.map((section) => (
