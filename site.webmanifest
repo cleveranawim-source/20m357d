@@ -4,8 +4,8 @@
   "description": "A personal Bible reading companion for 20 minutes a day over 357 days",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#f7f4ef",
-  "theme_color": "#315d55",
+  "background_color": "#f6f7fb",
+  "theme_color": "#8b3f5f",
   "icons": [
     {
       "src": "./icon-192-v1.png",
